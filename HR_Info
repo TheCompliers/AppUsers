@@ -86,7 +86,7 @@
     },
     {
       "Email": "manish.aggarwal@example.com",
-      "Designation": "Manager",
+      "Designation": "SeniorManager",
       "Function": "HR",
       "EmploymentStatus": "Active"
     },
@@ -98,7 +98,7 @@
     },
     {
       "Email": "kavya.reddy@example.com",
-      "Designation": "Manager",
+      "Designation": "Senior Manager",
       "Function": "HR",
       "EmploymentStatus": "Active"
     },
