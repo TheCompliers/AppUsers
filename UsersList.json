@@ -38,7 +38,7 @@
     {
       "name": "Neha Chatterjee",
       "email": "neha.chatterjee@example.com",
-      "applicationRoles": ["USER", "ANALYST"]
+      "applicationRoles": ["USER"]
     },
     {
       "name": "Rahul Nair",
