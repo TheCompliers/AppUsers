@@ -1,0 +1,104 @@
+{
+  "users": [
+    {
+      "name": "Aarav Sharma",
+      "email": "aarav.sharma@example.com",
+      "applicationRoles": ["USER"]
+    },
+    {
+      "name": "Ananya Verma",
+      "email": "ananya.verma@example.com",
+      "applicationRoles": ["ADMIN", "USER"]
+    },
+    {
+      "name": "Rohan Mehta",
+      "email": "rohan.mehta@example.com",
+      "applicationRoles": ["USER"]
+    },
+    {
+      "name": "Priya Iyer",
+      "email": "priya.iyer@example.com",
+      "applicationRoles": ["MANAGER"]
+    },
+    {
+      "name": "Kunal Gupta",
+      "email": "kunal.gupta@example.com",
+      "applicationRoles": ["USER", "SUPPORT"]
+    },
+    {
+      "name": "Sneha Kulkarni",
+      "email": "sneha.kulkarni@example.com",
+      "applicationRoles": ["USER"]
+    },
+    {
+      "name": "Vikram Singh",
+      "email": "vikram.singh@example.com",
+      "applicationRoles": ["ADMIN"]
+    },
+    {
+      "name": "Neha Chatterjee",
+      "email": "neha.chatterjee@example.com",
+      "applicationRoles": ["USER", "ANALYST"]
+    },
+    {
+      "name": "Rahul Nair",
+      "email": "rahul.nair@example.com",
+      "applicationRoles": ["DEVELOPER"]
+    },
+    {
+      "name": "Pooja Malhotra",
+      "email": "pooja.malhotra@example.com",
+      "applicationRoles": ["USER"]
+    },
+    {
+      "name": "Aditya Joshi",
+      "email": "aditya.joshi@example.com",
+      "applicationRoles": ["DEVELOPER", "USER"]
+    },
+    {
+      "name": "Kavya Reddy",
+      "email": "kavya.reddy@example.com",
+      "applicationRoles": ["MANAGER", "USER"]
+    },
+    {
+      "name": "Suresh Patil",
+      "email": "suresh.patil@example.com",
+      "applicationRoles": ["SUPPORT"]
+    },
+    {
+      "name": "Meera Bansal",
+      "email": "meera.bansal@example.com",
+      "applicationRoles": ["USER"]
+    },
+    {
+      "name": "Arjun Kapoor",
+      "email": "arjun.kapoor@example.com",
+      "applicationRoles": ["ADMIN", "DEVELOPER"]
+    },
+    {
+      "name": "Nikita Saxena",
+      "email": "nikita.saxena@example.com",
+      "applicationRoles": ["ANALYST"]
+    },
+    {
+      "name": "Deepak Yadav",
+      "email": "deepak.yadav@example.com",
+      "applicationRoles": ["USER"]
+    },
+    {
+      "name": "Ishita Ghosh",
+      "email": "ishita.ghosh@example.com",
+      "applicationRoles": ["USER", "SUPPORT"]
+    },
+    {
+      "name": "Manish Aggarwal",
+      "email": "manish.aggarwal@example.com",
+      "applicationRoles": ["MANAGER"]
+    },
+    {
+      "name": "Ritu Pandey",
+      "email": "ritu.pandey@example.com",
+      "applicationRoles": ["USER"]
+    }
+  ]
+}
