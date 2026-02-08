@@ -2,122 +2,122 @@
   "users": [
     {
       "Email": "neha.chatterjee@example.com",
-      "Designation": "USER",
-      "Function": "USER, ANALYST",
+      "Designation": "Associate",
+      "Function": "Operations",
       "EmploymentStatus": "Active"
     },
     {
       "Email": "arjun.kapoor@example.com",
-      "Designation": "ADMIN",
-      "Function": "ADMIN, DEVELOPER",
+      "Designation": "System Administrator",
+      "Function": "IT",
       "EmploymentStatus": "Inactive"
     },
     {
       "Email": "ritu.pandey@example.com",
-      "Designation": "USER",
-      "Function": "USER",
+      "Designation": "Associate",
+      "Function": "Operations",
       "EmploymentStatus": "Active"
     },
     {
       "Email": "kunal.gupta@example.com",
-      "Designation": "USER",
-      "Function": "USER, SUPPORT",
+      "Designation": "Associate",
+      "Function": "Operations",
       "EmploymentStatus": "Active"
     },
     {
       "Email": "rahul.nair@example.com",
-      "Designation": "DEVELOPER",
-      "Function": "DEVELOPER",
+      "Designation": "Software Engineer",
+      "Function": "IT",
       "EmploymentStatus": "Inactive"
     },
     {
       "Email": "meera.bansal@example.com",
-      "Designation": "USER",
-      "Function": "USER",
+      "Designation": "Associate",
+      "Function": "Operations",
       "EmploymentStatus": "Active"
     },
     {
       "Email": "vikram.singh@example.com",
-      "Designation": "ADMIN",
-      "Function": "ADMIN",
+      "Designation": "System Administrator",
+      "Function": "IT",
       "EmploymentStatus": "Active"
     },
     {
       "Email": "ishita.ghosh@example.com",
-      "Designation": "USER",
-      "Function": "USER, SUPPORT",
+      "Designation": "Associate",
+      "Function": "Operations",
       "EmploymentStatus": "Active"
     },
     {
       "Email": "aditya.joshi@example.com",
-      "Designation": "DEVELOPER",
-      "Function": "DEVELOPER, USER",
+      "Designation": "Software Engineer",
+      "Function": "IT",
       "EmploymentStatus": "Active"
     },
     {
       "Email": "priya.iyer@example.com",
-      "Designation": "MANAGER",
-      "Function": "MANAGER",
+      "Designation": "Manager",
+      "Function": "HR",
       "EmploymentStatus": "Active"
     },
     {
       "Email": "aarav.sharma@example.com",
-      "Designation": "USER",
-      "Function": "USER",
+      "Designation": "Associate",
+      "Function": "Operations",
       "EmploymentStatus": "Inactive"
     },
     {
       "Email": "nikita.saxena@example.com",
-      "Designation": "ANALYST",
-      "Function": "ANALYST",
+      "Designation": "Business Analyst",
+      "Function": "Finance",
       "EmploymentStatus": "Active"
     },
     {
       "Email": "suresh.patil@example.com",
-      "Designation": "SUPPORT",
-      "Function": "SUPPORT",
+      "Designation": "Support Engineer",
+      "Function": "IT",
       "EmploymentStatus": "Active"
     },
     {
       "Email": "pooja.malhotra@example.com",
-      "Designation": "USER",
-      "Function": "USER",
+      "Designation": "Associate",
+      "Function": "Operations",
       "EmploymentStatus": "Active"
     },
     {
       "Email": "manish.aggarwal@example.com",
-      "Designation": "MANAGER",
-      "Function": "MANAGER",
+      "Designation": "Manager",
+      "Function": "HR",
       "EmploymentStatus": "Active"
     },
     {
       "Email": "deepak.yadav@example.com",
-      "Designation": "USER",
-      "Function": "USER",
+      "Designation": "Associate",
+      "Function": "Operations",
       "EmploymentStatus": "Active"
     },
     {
       "Email": "kavya.reddy@example.com",
-      "Designation": "MANAGER",
-      "Function": "MANAGER, USER",
+      "Designation": "Manager",
+      "Function": "HR",
       "EmploymentStatus": "Active"
     },
     {
       "Email": "ananya.verma@example.com",
-      "Designation": "ADMIN",
-      "Function": "ADMIN, USER",
+      "Designation": "System Administrator",
+      "Function": "IT",
       "EmploymentStatus": "Active"
     },
     {
       "Email": "rohan.mehta@example.com",
-      "Designation": "USER",
-      "Function": "USER",
+      "Designation": "Associate",
+      "Function": "Operations",
       "EmploymentStatus": "Active"
     },
     {
       "Email": "sneha.kulkarni@example.com",
-      "Designation": "USER",
-      "Function": "USER",
+      "Designation": "Associate",
+      "Function": "Operations",
       "EmploymentStatus": "Active"
     }
   ]
