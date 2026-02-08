@@ -1,0 +1,124 @@
+{
+  "users": [
+    {
+      "Email": "neha.chatterjee@example.com",
+      "Designation": "USER",
+      "Function": "USER, ANALYST",
+      "EmploymentStatus": "Active"
+    },
+    {
+      "Email": "arjun.kapoor@example.com",
+      "Designation": "ADMIN",
+      "Function": "ADMIN, DEVELOPER",
+      "EmploymentStatus": "Inactive"
+    },
+    {
+      "Email": "ritu.pandey@example.com",
+      "Designation": "USER",
+      "Function": "USER",
+      "EmploymentStatus": "Active"
+    },
+    {
+      "Email": "kunal.gupta@example.com",
+      "Designation": "USER",
+      "Function": "USER, SUPPORT",
+      "EmploymentStatus": "Active"
+    },
+    {
+      "Email": "rahul.nair@example.com",
+      "Designation": "DEVELOPER",
+      "Function": "DEVELOPER",
+      "EmploymentStatus": "Inactive"
+    },
+    {
+      "Email": "meera.bansal@example.com",
+      "Designation": "USER",
+      "Function": "USER",
+      "EmploymentStatus": "Active"
+    },
+    {
+      "Email": "vikram.singh@example.com",
+      "Designation": "ADMIN",
+      "Function": "ADMIN",
+      "EmploymentStatus": "Active"
+    },
+    {
+      "Email": "ishita.ghosh@example.com",
+      "Designation": "USER",
+      "Function": "USER, SUPPORT",
+      "EmploymentStatus": "Active"
+    },
+    {
+      "Email": "aditya.joshi@example.com",
+      "Designation": "DEVELOPER",
+      "Function": "DEVELOPER, USER",
+      "EmploymentStatus": "Active"
+    },
+    {
+      "Email": "priya.iyer@example.com",
+      "Designation": "MANAGER",
+      "Function": "MANAGER",
+      "EmploymentStatus": "Active"
+    },
+    {
+      "Email": "aarav.sharma@example.com",
+      "Designation": "USER",
+      "Function": "USER",
+      "EmploymentStatus": "Inactive"
+    },
+    {
+      "Email": "nikita.saxena@example.com",
+      "Designation": "ANALYST",
+      "Function": "ANALYST",
+      "EmploymentStatus": "Active"
+    },
+    {
+      "Email": "suresh.patil@example.com",
+      "Designation": "SUPPORT",
+      "Function": "SUPPORT",
+      "EmploymentStatus": "Active"
+    },
+    {
+      "Email": "pooja.malhotra@example.com",
+      "Designation": "USER",
+      "Function": "USER",
+      "EmploymentStatus": "Active"
+    },
+    {
+      "Email": "manish.aggarwal@example.com",
+      "Designation": "MANAGER",
+      "Function": "MANAGER",
+      "EmploymentStatus": "Active"
+    },
+    {
+      "Email": "deepak.yadav@example.com",
+      "Designation": "USER",
+      "Function": "USER",
+      "EmploymentStatus": "Active"
+    },
+    {
+      "Email": "kavya.reddy@example.com",
+      "Designation": "MANAGER",
+      "Function": "MANAGER, USER",
+      "EmploymentStatus": "Active"
+    },
+    {
+      "Email": "ananya.verma@example.com",
+      "Designation": "ADMIN",
+      "Function": "ADMIN, USER",
+      "EmploymentStatus": "Active"
+    },
+    {
+      "Email": "rohan.mehta@example.com",
+      "Designation": "USER",
+      "Function": "USER",
+      "EmploymentStatus": "Active"
+    },
+    {
+      "Email": "sneha.kulkarni@example.com",
+      "Designation": "USER",
+      "Function": "USER",
+      "EmploymentStatus": "Active"
+    }
+  ]
+}
