@@ -8,7 +8,7 @@
     {
       "name": "Ananya Verma",
       "email": "ananya.verma@example.com",
-      "applicationRoles": ["ADMIN", "USER"]
+      "applicationRoles": ["ADMIN"]
     },
     {
       "name": "Rohan Mehta",
@@ -23,7 +23,7 @@
     {
       "name": "Kunal Gupta",
       "email": "kunal.gupta@example.com",
-      "applicationRoles": ["USER", "SUPPORT"]
+      "applicationRoles": ["SUPPORT"]
     },
     {
       "name": "Sneha Kulkarni",
@@ -53,12 +53,12 @@
     {
       "name": "Aditya Joshi",
       "email": "aditya.joshi@example.com",
-      "applicationRoles": ["DEVELOPER", "USER"]
+      "applicationRoles": ["DEVELOPER"]
     },
     {
       "name": "Kavya Reddy",
       "email": "kavya.reddy@example.com",
-      "applicationRoles": ["MANAGER", "USER"]
+      "applicationRoles": ["USER"]
     },
     {
       "name": "Suresh Patil",
@@ -73,7 +73,7 @@
     {
       "name": "Arjun Kapoor",
       "email": "arjun.kapoor@example.com",
-      "applicationRoles": ["ADMIN", "DEVELOPER"]
+      "applicationRoles": ["ADMIN"]
     },
     {
       "name": "Nikita Saxena",
@@ -88,7 +88,7 @@
     {
       "name": "Ishita Ghosh",
       "email": "ishita.ghosh@example.com",
-      "applicationRoles": ["USER", "SUPPORT"]
+      "applicationRoles": ["SUPPORT"]
     },
     {
       "name": "Manish Aggarwal",
